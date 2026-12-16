@@ -1,0 +1,6 @@
+[
+  { "name": "1-greenhouse.jpg", "query": "?shot=play&scene=0&found=3" },
+  { "name": "2-harbor.jpg", "query": "?shot=play&scene=1&found=4" },
+  { "name": "3-aquarium.jpg", "query": "?shot=play&scene=4&found=4" },
+  { "name": "4-library.jpg", "query": "?shot=play&scene=5&found=3" }
+]
